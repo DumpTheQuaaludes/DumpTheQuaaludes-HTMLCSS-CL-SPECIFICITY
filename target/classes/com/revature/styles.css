@@ -23,7 +23,7 @@ ID Selector Specificity:
    {
       color: blue;
       font-size: 14px;
-      font-weight: normal;
+      font-weight: 400;
    }
 /*  
    Now, visualize the element with ID "high-specificity" as a vibrant sunset. Choose a bold `red` color
@@ -33,9 +33,9 @@ ID Selector Specificity:
 */
    #high-specificity
    {
-      color: rgba(red, 0, 0, 80);
+      color: rgba(255, 0, 0, 1);
       font-size: 16px;
-      font-weight: bold;
+      font-weight: 700;
    }
 /*  
 Class Selector Specificity:
@@ -59,6 +59,6 @@ Class Selector Specificity:
  .class2
  {
    color:yellow;
-   font-size:20px;
+   font-size: 20px;
    font-weight: bold;
  }
