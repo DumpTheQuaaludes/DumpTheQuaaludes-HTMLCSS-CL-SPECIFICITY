@@ -18,12 +18,26 @@ ID Selector Specificity:
    Envision the element with ID "low-specificity" as a calm ocean. Paint it with a serene `blue` color.
    Keep the `font size at 14px`.
    For `font weight`, opt for a `normal` appearance.
- 
+*/
+   #low-specificity
+   {
+      color: blue;
+      font-size: 14px;
+      font-weight: normal;
+   }
+/*  
    Now, visualize the element with ID "high-specificity" as a vibrant sunset. Choose a bold `red` color
    to capture the intensity. You can also play with RGBA values for a more dynamic effect. 
    Adjust the `font size to 16px` for a balanced look.
    To emphasize importance, make the `font weight bold`.
- 
+*/
+   #high-specificity
+   {
+      color: rgba(red, 0, 0, 80);
+      font-size: 16px;
+      font-weight: bold;
+   }
+/*  
 Class Selector Specificity:
    
    Picture elements with class "class1" as lush green fields. Incorporate `green` tones elegantly. 
@@ -33,5 +47,18 @@ Class Selector Specificity:
    Imagine elements with class "class2" as a bright field of sunflowers. Paint them with a cheerful `yellow`
    color to evoke warmth and positivity.
    Increase the `font size to 20px` for prominence and energy. `Bold font weight` will further enhance the impact.
-
  */
+
+ .class1
+ {
+   color:green;
+   font-size: 18px;
+   font-weight: normal;
+ }
+
+ .class2
+ {
+   color:yellow;
+   font-size:20px;
+   font-weight: bold;
+ }
